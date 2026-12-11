@@ -821,3 +821,60 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* keep the footer clear of the fixed preview ribbon (demo build only) */
 body:has(.demo-ribbon) .footer { padding-bottom: 72px; }
+
+/* ============ TEAM / PROJECTS / CLIENTS PAGES ============ */
+.subhero--short { min-height: max(54svh, 460px); }
+.more-link { margin-top: 30px; }
+.btn--onlight:hover { background: var(--ink); color: #fff; }
+a.clients__label { color: #fff; }
+a.clients__label:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.team__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2.4vw, 34px); align-items: start; }
+.member { background: #fff; border: 1px solid var(--line); }
+.member__photo { background: var(--slate); }
+.member__photo img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.08; object-fit: cover; object-position: center 18%; filter: grayscale(1) contrast(1.05); }
+.member__body { padding: 24px 24px 26px; }
+.member__body h3 { font-stretch: 112%; font-weight: 600; font-size: 1.45rem; line-height: 1.1; letter-spacing: -.02em; }
+.member__role { display: block; margin-top: 8px; color: var(--accent-ink); font-size: 10.5px; }
+.member__body p { margin-top: 16px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.member__pts { margin-top: 14px; border-top: 1px solid var(--line); }
+.member__pts li { font-size: 14px; padding: 9px 0; }
+
+.team-more__grid, .more-work__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+.team-more__grid .sheet-head { margin-bottom: 28px; }
+.team-more__lede { margin: 0 0 22px; font-size: 1.06rem; line-height: 1.6; color: var(--muted); max-width: 34em; }
+.more-work__grid .team-more__lede { margin-top: 22px; }
+.team-more .ticks + .btn, .more-work .btn { margin-top: 28px; }
+
+.projects__grid--all .card { aspect-ratio: 4 / 3.1; }
+.mini { width: 100%; border-collapse: collapse; }
+.mini th { text-align: left; padding: 0 16px 12px 0; border-bottom: 1px solid var(--text); font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: .11em; text-transform: uppercase; color: var(--muted); }
+.mini td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; line-height: 1.4; vertical-align: top; }
+.mini td:first-child { font-weight: 600; }
+.mini td:not(:first-child) { color: var(--muted); white-space: nowrap; }
+
+.clientgroup + .clientgroup { margin-top: clamp(48px, 6vw, 84px); }
+.clientgroup__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 20px; }
+.clientgroup__head h2 { font-stretch: 112%; font-weight: 600; font-size: clamp(1.35rem, 2.1vw, 1.85rem); letter-spacing: -.02em; }
+.clientgroup__head .mono { color: var(--muted); font-size: 10.5px; white-space: nowrap; }
+.logos { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+.logo { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); }
+.logo__img { aspect-ratio: 3 / 2; display: grid; place-items: center; padding: 16px 18px; }
+.logo__img img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.logo__name { margin-top: auto; padding: 9px 12px 10px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 9.5px; letter-spacing: .08em; line-height: 1.35; text-transform: uppercase; color: var(--muted); }
+.namelist { columns: 2; column-gap: 40px; }
+.namelist li { break-inside: avoid; padding: 12px 0; border-bottom: 1px solid var(--line); font-weight: 600; font-size: 15.5px; }
+.also__note { margin-top: 22px; color: var(--muted); font-size: 10px; }
+
+.cta-band { padding: clamp(56px, 7vw, 96px) 0; }
+.cta-band__inner { display: flex; justify-content: space-between; align-items: center; gap: 28px; flex-wrap: wrap; }
+.cta-band h2 { max-width: 16em; }
+
+@media (max-width: 1100px) { .logos { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 900px) {
+  .team__grid { grid-template-columns: 1fr; max-width: 460px; }
+  .team-more__grid, .more-work__grid { grid-template-columns: 1fr; }
+  .logos { grid-template-columns: repeat(3, 1fr); }
+  .mini td:not(:first-child) { white-space: normal; }
+}
+@media (max-width: 560px) { .logos { grid-template-columns: repeat(2, 1fr); } .namelist { columns: 1; } }
