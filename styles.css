@@ -526,15 +526,15 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .form label { display: grid; gap: 7px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .11em; text-transform: uppercase; color: var(--muted-d); }
 .form input, .form select, .form textarea {
   width: 100%; padding: 13px 14px;
-  font-family: var(--display); font-size: 15.5px; letter-spacing: 0; text-transform: none; color: #fff;
-  background: rgba(20, 26, 34, .6); border: 1px solid var(--line-d); border-radius: 2px;
-  transition: border-color .25s, background .25s;
+  font-family: var(--display); font-size: 15.5px; letter-spacing: 0; text-transform: none; color: var(--ink);
+  background: #fff; border: 1px solid #fff; border-radius: 2px;
+  transition: border-color .25s, box-shadow .25s;
 }
-.form select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, #fff 50%), linear-gradient(135deg, #fff 50%, transparent 50%); background-position: calc(100% - 19px) 21px, calc(100% - 14px) 21px; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
-.form select option { color: #111; }
-.form textarea { resize: vertical; min-height: 110px; }
-.form ::placeholder { color: rgba(255, 255, 255, .35); }
-.form input:focus, .form select:focus, .form textarea:focus { outline: 0; border-color: var(--accent); background-color: rgba(20, 26, 34, .85); }
+.form select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--ink) 50%), linear-gradient(135deg, var(--ink) 50%, transparent 50%); background-position: calc(100% - 19px) 21px, calc(100% - 14px) 21px; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
+.form select option { background: #fff; color: #111; }
+.form textarea { resize: vertical; min-height: 132px; line-height: 1.5; }
+.form ::placeholder { color: rgba(27, 34, 44, .5); opacity: 1; }
+.form input:focus, .form select:focus, .form textarea:focus { outline: 0; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(255, 90, 31, .28); }
 .form__foot { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
 .form__msg { color: var(--accent); font-size: 10.5px; }
 
@@ -751,7 +751,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .form--light label { color: var(--muted); }
 .form--light input, .form--light select, .form--light textarea { background-color: var(--paper); border-color: var(--line); color: var(--text); }
 .form--light input:focus, .form--light select:focus, .form--light textarea:focus { background-color: #fff; border-color: var(--accent); }
-.form--light ::placeholder { color: rgba(27, 34, 44, .38); }
+.form--light ::placeholder { color: rgba(27, 34, 44, .45); }
 .form--light select { background-image: linear-gradient(45deg, transparent 50%, var(--text) 50%), linear-gradient(135deg, var(--text) 50%, transparent 50%); }
 .form--light input[type=file] { padding: 10px 12px; font-size: 14px; }
 .form--light .btn--accent:hover { background: var(--ink); color: #fff; }
@@ -818,3 +818,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .reg td.row__time { text-align: right; }
   .reg td.row__scope { text-align: right; }
 }
+
+/* keep the footer clear of the fixed preview ribbon (demo build only) */
+body:has(.demo-ribbon) .footer { padding-bottom: 72px; }
