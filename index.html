@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<script>if (Date.now() > Date.parse("2026-12-16T18:30:00Z")) location.replace("expired.html");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AEDBM Consultants — Architecture, Structural & MEP Design Engineers</title>
+<meta name="description" content="AEDBM Consultants Pvt Ltd is an ISO 9001:2015 certified multi-disciplinary design consultancy delivering architecture, structural and MEP engineering for industrial and commercial projects across India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Logo symbol, redrawn as vector from the company profile -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="aedbm-mark" viewBox="0 0 1505 356">
+    <rect x="7" y="7" width="1491" height="342" fill="none" stroke="currentColor" stroke-width="14"/>
+    <path fill="currentColor" d="M50 306 178 50l128 256zM370 50h192L373 178l189 128H370zM475 178l87-56v112zM625 50l193 128-193 128zM880 50h193L883 178l190 128H880zM1135 50h320v256L1295 53 1135 306z"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
+  <symbol id="tri" viewBox="0 0 10 10"><path d="M0 10 5 0l5 10z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="AEDBM Consultants — home">
+      <svg class="brand__mark"><use href="#aedbm-mark"/></svg>
+      <span class="brand__text">AEDBM<small>Consultants Pvt Ltd</small></span>
+    </a>
+    <div class="nav__links" id="navLinks">
+      <a href="#firm">Firm</a>
+      <a href="#disciplines">Disciplines</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#projects">Projects</a>
+      <a href="#bim">BIM</a>
+      <a href="#process">Process</a>
+      <a href="#leadership">Leadership</a>
+      <a href="careers.html">Careers</a>
+    </div>
+    <div class="nav__right">
+      <a class="nav__phone" href="tel:+919902553651">+91 99025 53651</a>
+      <a class="btn btn--accent btn--sm" href="#contact">Discuss a project <svg><use href="#arrow"/></svg></a>
+      <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero__slides" id="heroSlides"></div>
+  <div class="hero__shade"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow eyebrow--light"><svg><use href="#tri"/></svg> Consulting Engineers &nbsp;·&nbsp; ISO 9001:2015 Certified</p>
+      <h1 class="hero__title" id="heroTitle"></h1>
+      <p class="hero__lede">Architecture, structures and MEP under one roof. AEDBM designs safe, sustainable and cost-optimised factories, towers and campuses for India's most demanding owners.</p>
+      <div class="hero__cta">
+        <a class="btn btn--accent" href="#projects">Explore projects <svg><use href="#arrow"/></svg></a>
+        <a class="btn btn--ghost" href="#disciplines">Our disciplines</a>
+      </div>
+    </div>
+
+    <aside class="hero__card" aria-live="polite">
+      <div class="hero__card-top">
+        <span class="mono" id="cardIdx">01 / 04</span>
+        <span class="mono hero__card-status" id="cardStatus">Completed</span>
+      </div>
+      <h2 id="cardName"></h2>
+      <p id="cardPlace"></p>
+      <dl class="hero__card-specs" id="cardSpecs"></dl>
+    </aside>
+  </div>
+
+  <div class="wrap hero__tabs" id="heroTabs" role="tablist" aria-label="Featured projects"></div>
+</header>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="wrap stats__grid">
+    <div class="stat reveal">
+      <div class="stat__num"><span data-count="17.76" data-dec="2">0</span><em>lakh m²</em></div>
+      <p>Industrial built-up area designed, with a further 6.4 lakh m² in progress</p>
+    </div>
+    <div class="stat reveal">
+      <div class="stat__num"><span data-count="190">0</span><em>lakh ft²</em></div>
+      <p>Commercial built-up area completed, and 240 lakh ft² currently on the boards</p>
+    </div>
+    <div class="stat reveal">
+      <div class="stat__num"><span data-count="37">0</span><em>+ years</em></div>
+      <p>Of consulting leadership, from simple frames to shells, domes and 52-storey towers</p>
+    </div>
+    <div class="stat reveal">
+      <div class="stat__num"><span data-count="75">0</span><em>people</em></div>
+      <p>Architects, engineers and BIM specialists across Bengaluru, Chennai and Hyderabad</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLIENT MARQUEE ============ -->
+<section class="clients" aria-label="Selected clients">
+  <div class="clients__label mono">Trusted by</div>
+  <div class="clients__track" id="clientTrack"></div>
+</section>
+
+<!-- ============ FIRM ============ -->
+<section class="section firm" id="firm">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <span class="mono">01 — The firm</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">AEDBM / Profile</span>
+    </div>
+
+    <div class="firm__grid">
+      <div class="firm__statement reveal">
+        <h2 class="display">We design factories and buildings that are <mark>safe, inclusive, sustainable and healthy</mark> — efficient to operate and optimised for cost.</h2>
+      </div>
+      <div class="firm__body reveal">
+        <p>AEDBM Consultants is a multi-disciplinary design practice. Architects, structural engineers and MEP specialists work as one team, on one coordinated Revit model, so that what reaches site has already been resolved on screen.</p>
+        <p>Every commission is approached holistically, from feasibility and master planning through tender, construction supervision and final certification.</p>
+        <div class="firm__vm">
+          <div><span class="mono">Vision</span><p>Safe, inclusive, sustainable and healthy facilities that are efficient in operation and optimised for cost.</p></div>
+          <div><span class="mono">Mission</span><p>To carry that vision into every design through a holistic, multi-disciplinary approach.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="firm__visual">
+      <figure class="firm__photo reveal">
+        <img src="assets/img/safran-front.jpg" alt="Safran HAL Aircraft Engines facility, Bengaluru" loading="lazy">
+        <figcaption class="mono">Safran HAL Aircraft Engines · Bengaluru</figcaption>
+      </figure>
+      <div class="firm__values">
+        <div class="value reveal"><span class="value__n mono">A</span><h3>Insightful &amp; evolving</h3><p>Innovative and technically current. We expect new thinking on every project, and from every engineer.</p></div>
+        <div class="value reveal"><span class="value__n mono">B</span><h3>Customer centric</h3><p>The owner's process, budget and deadline define the brief. The building is designed around them.</p></div>
+        <div class="value reveal"><span class="value__n mono">C</span><h3>Design excellence</h3><p>A real passion for getting it right, from the structural concept to the last coordinated detail.</p></div>
+        <div class="value reveal"><span class="value__n mono">D</span><h3>Collaborative</h3><p>One integrated team with clients, vendors and contractors, across three offices.</p></div>
+      </div>
+      <div class="iso reveal">
+        <div class="iso__badge"><strong>ISO</strong><span>9001:2015</span></div>
+        <p>Certified quality management across all three branches — Chennai, Bengaluru and Hyderabad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DISCIPLINES ============ -->
+<section class="section section--dark disciplines" id="disciplines">
+  <div class="bp-grid" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sheet-head sheet-head--dark reveal">
+      <span class="mono">02 — Disciplines</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">Nine services · One model</span>
+    </div>
+    <div class="disc__intro reveal">
+      <h2 class="display">Every discipline a building needs, coordinated by one team.</h2>
+      <p>Clients appoint AEDBM for a single service or the full ASMEP scope. Either way, the result is one set of clash-free, construction-ready drawings.</p>
+    </div>
+
+    <div class="disc__layout">
+      <div class="disc__viewer reveal" id="discViewer" aria-hidden="true"></div>
+      <ol class="disc__list" id="discList"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRACTICES ============ -->
+<section class="section practices" id="practices">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <span class="mono">03 — Two practices</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">Industrial / Commercial</span>
+    </div>
+    <div class="practices__grid">
+      <article class="practice reveal">
+        <div class="practice__img"><img src="assets/img/hccb-telangana.jpg" alt="Greenfield beverage plant master plan, Telangana" loading="lazy"></div>
+        <div class="practice__body">
+          <span class="mono">Practice A</span>
+          <h3>Industrial</h3>
+          <p>Greenfield plants, brownfield expansions, warehousing parks and test facilities, designed around the process inside them.</p>
+          <dl>
+            <div><dt>17,76,000 m²</dt><dd>Built-up area delivered</dd></div>
+            <div><dt>6,40,791 m²</dt><dd>Ongoing</dd></div>
+          </dl>
+          <ul class="chips">
+            <li>Feasibility &amp; surveys</li><li>Master planning</li><li>Utility &amp; process piping</li><li>STP / ETP</li><li>HT &amp; LT electrical</li><li>Worker-comfort studies</li><li>Green building</li><li>Owner's engineer</li>
+          </ul>
+          <a class="link" href="#sectors">See sector experience <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="practice reveal">
+        <div class="practice__img"><img src="assets/img/goldengrove-3.jpg" alt="Prestige Golden Grove podium courtyard, Hyderabad" loading="lazy"></div>
+        <div class="practice__body">
+          <span class="mono">Practice B</span>
+          <h3>Commercial</h3>
+          <p>High-rise residential, retail, hospitals, campuses and offices, including structures in seismic zones 4 and 5.</p>
+          <dl>
+            <div><dt>190 lakh ft²</dt><dd>Built-up area completed</dd></div>
+            <div><dt>240 lakh ft²</dt><dd>Ongoing</dd></div>
+          </dl>
+          <ul class="chips">
+            <li>Mivan systems</li><li>Flat slab</li><li>Post-tension flat slab</li><li>Coffer slab</li><li>Long-span portals</li><li>RCC shells &amp; domes</li><li>Hollow block slabs</li><li>Precast</li>
+          </ul>
+          <a class="link" href="#projects">See commercial projects <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTORS ============ -->
+<section class="section section--paper2 sectors" id="sectors">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <span class="mono">04 — Sector experience</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">Project register</span>
+    </div>
+    <div class="sectors__head reveal">
+      <h2 class="display">A record you can check, line by line.</h2>
+      <p>Repeat commissions from the same owners, plant after plant. Select a sector to see the register.</p>
+    </div>
+    <div class="sectors__tabs reveal" id="sectorTabs" role="tablist"></div>
+    <div class="register reveal">
+      <div class="register__meta">
+        <span class="mono" id="sectorCount"></span>
+        <span class="mono register__legend">A Architecture · S Structural · MEP Mechanical, Electrical, Plumbing · D&amp;B Design &amp; Build</span>
+      </div>
+      <div class="register__table" id="sectorTable" role="table"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section section--dark projects" id="projects">
+  <div class="wrap">
+    <div class="sheet-head sheet-head--dark reveal">
+      <span class="mono">05 — Selected work</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">Portfolio</span>
+    </div>
+    <div class="projects__head reveal">
+      <h2 class="display">Built, and being built.</h2>
+      <div class="filters" id="projFilters" role="tablist"></div>
+    </div>
+    <div class="projects__grid" id="projGrid"></div>
+    <p class="projects__note mono" id="projNote"></p>
+  </div>
+</section>
+
+<!-- ============ BIM ============ -->
+<section class="section bim" id="bim">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <span class="mono">06 — BIM coordination</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">Revit · BIM 360</span>
+    </div>
+    <div class="bim__head">
+      <h2 class="display reveal">Every pipe, duct and cable tray is modelled before it is built.</h2>
+      <p class="reveal">All disciplines are coordinated in Revit, with clash detection in BIM 360 and vendor-supplied OEM equipment placed in the model. Site teams receive drawings that fit the first time.</p>
+    </div>
+    <div class="bim__mosaic" id="bimMosaic"></div>
+
+    <div class="tools reveal">
+      <div class="tools__title"><span class="mono">Software proficiency</span></div>
+      <ul class="tools__list" id="toolsList"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section section--dark process" id="process">
+  <div class="bp-grid" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="sheet-head sheet-head--dark reveal">
+      <span class="mono">07 — Working methodology</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">Brief to as-built</span>
+    </div>
+    <h2 class="display process__title reveal">One accountable team, from client brief to O&amp;M manuals.</h2>
+    <div class="process__grid">
+      <article class="phase reveal">
+        <header><span class="phase__n">01</span><h3>Pre-bid</h3></header>
+        <ul>
+          <li>Client's brief &amp; room data sheets</li><li>Conceptual plan</li><li>Finalisation of specifications</li><li>Financial outlays</li><li>Project deadlines</li><li>Statutory approvals</li><li>Tender drawings</li>
+        </ul>
+      </article>
+      <article class="phase reveal">
+        <header><span class="phase__n">02</span><h3>Bid</h3></header>
+        <ul>
+          <li>Bid documents</li><li>Invite and receive bids</li><li>Bid analysis &amp; technical evaluation</li><li>Negotiation</li><li>Contractor recommendation</li><li>Finalise agreement</li>
+        </ul>
+      </article>
+      <article class="phase reveal">
+        <header><span class="phase__n">03</span><h3>Post-bid</h3></header>
+        <ul>
+          <li>Good-for-construction drawings</li><li>Shop drawing &amp; submittal approvals</li><li>Project supervision</li><li>Variations and extra items</li><li>Final certification</li><li>As-built drawings</li><li>O&amp;M manuals &amp; project closure</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEADERSHIP ============ -->
+<section class="section leadership" id="leadership">
+  <div class="wrap">
+    <div class="sheet-head reveal">
+      <span class="mono">08 — Leadership</span>
+      <span class="sheet-head__rule"></span>
+      <span class="mono">Director</span>
+    </div>
+    <div class="lead__grid">
+      <figure class="lead__photo reveal">
+        <img src="assets/img/director.jpg" alt="N.S. Rajendran, Director" loading="lazy">
+        <figcaption>
+          <strong>N.S. Rajendran</strong>
+          <span class="mono">Director</span>
+        </figcaption>
+      </figure>
+      <div class="lead__body">
+        <h2 class="display reveal">37 years of structures, from beam-and-slab to shells, domes and blast-resistant design.</h2>
+        <div class="lead__cols">
+          <div class="reveal">
+            <span class="mono">Expertise</span>
+            <ul class="ticks">
+              <li>Concrete and steel structures, including high-rise in seismic zones 4 and 5</li>
+              <li>Structures subjected to blast loading from explosives</li>
+              <li>Overall project coordination across disciplines, including MEP</li>
+              <li>Innovation on every project, and the same demanded of the team</li>
+            </ul>
+            <span class="mono lead__gap">Credentials</span>
+            <ul class="plain">
+              <li>M.Tech (Structures), Bharathiar University, Coimbatore — 1987</li>
+              <li>B.E. (Civil), Bangalore University — 1984</li>
+              <li>Member, Institution of Engineers (India)</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <span class="mono">Career</span>
+            <ol class="career">
+              <li><time>2015 – 2017</time><span>Director &amp; CEO, Chetana Engineering Services Pvt. Ltd.</span></li>
+              <li><time>2008 – 2015</time><span>Principal Consultant, SEMAC Consultants Pvt. Ltd.</span></li>
+              <li><time>1999 – 2008</time><span>Director, SEMAC Pvt. Ltd.</span></li>
+              <li><time>1997 – 1999</time><span>Technical Director</span></li>
+              <li><time>1994 – 1998</time><span>Chief Engineer</span></li>
+              <li><time>1987 – 1994</time><span>Design Engineer</span></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="awards">
+      <div class="award reveal"><span class="award__yr">2010</span><h3>UNITECH Award</h3><p>Outstanding Concrete Structure in Andhra Pradesh — Park Hotel, Hyderabad</p></div>
+      <div class="award reveal"><span class="award__yr">2002</span><h3>ICI (KBC) Certificate of Appreciation</h3><p>Note Mudran Press, Bengaluru</p></div>
+      <div class="award reveal"><span class="award__yr">1999</span><h3>ACCE Award</h3><p>Outstanding Steel Structure</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section--dark contact" id="contact">
+  <div class="contact__bg" aria-hidden="true"></div>
+  <div class="wrap contact__grid">
+    <div class="contact__lead reveal">
+      <p class="eyebrow eyebrow--light"><svg><use href="#tri"/></svg> Start a conversation</p>
+      <h2 class="display">Tell us about the facility you need to build.</h2>
+      <p>Share the site, the process and the timeline. A senior engineer will respond with how we would approach it.</p>
+      <div class="contact__direct">
+        <a href="tel:+919902553651"><span class="mono">Call</span>+91 99025 53651</a>
+        <a href="mailto:rajendra@aedbm.com"><span class="mono">Email</span>rajendra@aedbm.com</a>
+      </div>
+    </div>
+
+    <form class="form reveal" id="enquiry" novalidate>
+      <div class="form__row">
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Company<input type="text" name="company" autocomplete="organization"></label>
+      </div>
+      <div class="form__row">
+        <label>Work email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Project type
+          <select name="type">
+            <option>Industrial — greenfield</option>
+            <option>Industrial — expansion</option>
+            <option>Warehousing</option>
+            <option>Residential / high-rise</option>
+            <option>Retail, healthcare or campus</option>
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+      <label>Brief<textarea name="brief" rows="4" placeholder="Location, approximate built-up area, services required"></textarea></label>
+      <div class="form__foot">
+        <button class="btn btn--accent" type="submit">Send enquiry <svg><use href="#arrow"/></svg></button>
+        <p class="form__msg mono" id="formMsg" role="status"></p>
+      </div>
+    </form>
+  </div>
+
+  <div class="wrap offices">
+    <div class="office reveal"><span class="mono">Bengaluru</span><p>Brigade Twin Towers, Beacon Tower, 7th Floor, Unit A&amp;B, No. 11/1-4, Pipeline Road, HMT, Yeswanthpur, Bengaluru 560022</p></div>
+    <div class="office reveal"><span class="mono">Chennai</span><p>Plot #3, Royal Avenue, Thiruveethi Amman Kovil New Street, Koyambedu, Chennai</p></div>
+    <div class="office reveal"><span class="mono">Hyderabad</span><p>6-1-280/F, First Floor (above SBI Bank), Padmarao Nagar, Secunderabad, Telangana 500025</p></div>
+    <div class="office reveal"><span class="mono">Registered office</span><p>AEDBM Consultants Pvt. Ltd., 16 Ramanathan Street, Kilpauk, Chennai 600010</p></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <a class="brand" href="#top">
+      <svg class="brand__mark"><use href="#aedbm-mark"/></svg>
+      <span class="brand__text">AEDBM<small>Consultants Pvt Ltd</small></span>
+    </a>
+    <div class="footer__links"><a href="#projects">Projects</a><a href="careers.html">Careers</a><a href="#contact">Contact</a></div>
+    <p class="mono">An ISO 9001:2015 certified company</p>
+    <p class="mono">© 2026 AEDBM Consultants Pvt Ltd</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<div class="demo-ribbon" role="note"><i></i>Design preview · not the live website · available until 16 Dec 2026</div>
+</body>
+</html>
