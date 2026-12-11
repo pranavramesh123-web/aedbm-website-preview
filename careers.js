@@ -1,18 +1,10 @@
 /* AEDBM Consultants — careers page.
-   JOBS below are SAMPLE listings to be replaced with real openings. */
+   JOBS below are SAMPLE listings to be replaced with real openings. They are rendered by this
+   script on purpose: move them into careers.html (with JobPosting schema) once they are real. */
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const el = (tag, cls, html) => { const n = document.createElement(tag); if (cls) n.className = cls; if (html != null) n.innerHTML = html; return n; };
-
-const TEAMS = [
-  ['Structural engineering', 'Analysis and design of concrete and steel structures, from factory portals to high-rise towers.', ['Design engineers', 'Project leaders', 'ETABS · SAFE · STAAD Pro']],
-  ['Architecture', 'Feasibility, master planning and building design for industrial and commercial clients.', ['Architects', 'Designers', 'Revit · SketchUp']],
-  ['MEP engineering', 'Electrical, HVAC, fire protection, public health and utility piping design.', ['Electrical', 'HVAC', 'PHE & fire', 'ETAP · HAP']],
-  ['BIM & CAD', 'Federated Revit models, clash detection and coordinated construction drawings.', ['BIM engineers', 'CADD engineers', 'Drafters']],
-  ['Estimation & quantity surveying', 'Quantities, cost estimates, tender documents and bid analysis.', ['Quantity surveyors', 'Estimators']],
-  ['Project management & site', 'Coordination between client, design teams and contractors through to handover.', ['Project coordinators', 'Site managers', 'MEP coordinators']],
-];
 
 // SAMPLE DATA — replace with real openings
 const JOBS = [
@@ -37,9 +29,6 @@ burger.addEventListener('click', () => {
   burger.setAttribute('aria-expanded', open);
   document.body.style.overflow = open ? 'hidden' : '';
 });
-
-/* teams */
-$('#teamList').innerHTML = TEAMS.map(([n, d, chips], i) => `<article class="team reveal" style="--d:${i * 0.05}s"><span class="team__n">0${i + 1}</span><div><h3>${n}</h3><p>${d}</p><ul class="chips">${chips.map(c => `<li>${c}</li>`).join('')}</ul></div></article>`).join('');
 
 /* jobs */
 const tabs = $('#officeTabs'), list = $('#jobList'), roleSelect = $('#roleSelect');
