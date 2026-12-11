@@ -124,26 +124,43 @@ const secIo = new IntersectionObserver(entries => entries.forEach(e => {
 $$('section[id]').forEach(s => secIo.observe(s));
 
 /* ---------------- enquiry form ----------------
-   Sends the enquiry to a Google Apps Script web app, which adds a row to the leads sheet
-   and emails the team. Set-up steps are at the top of form-backend/google-apps-script.js;
-   paste the web app URL (it ends in /exec) between the quotes below. */
-const FORM_ENDPOINT = '';
+   Enquiries are emailed through FormSubmit (formsubmit.co), a form-to-email relay.
+   FORM_EMAIL is the TEST recipient for the demo: change it to rajendra@aedbm.com before go-live.
+   Each new recipient (and each new site address) has to click the one-time "Activate Form"
+   link FormSubmit emails on the first submission.
+   The Google Sheet + email version is ready in form-backend/google-apps-script.js for later. */
+const FORM_EMAIL = 'pranav@agentminds.ai';
+const FORM_ENDPOINT = FORM_EMAIL ? 'https://formsubmit.co/ajax/' + FORM_EMAIL : '';
 const enquiry = $('#enquiry'), formMsg = $('#formMsg');
 enquiry.addEventListener('submit', async e => {
   e.preventDefault();
   if (!enquiry.reportValidity()) return;
   if (!FORM_ENDPOINT) { formMsg.textContent = 'This form is not connected yet. Please email rajendra@aedbm.com.'; return; }
-  const btn = $('button[type=submit]', enquiry);
+  const btn = $('button[type=submit]', enquiry), v = n => enquiry.elements[n].value.trim();
   btn.disabled = true; formMsg.textContent = 'Sending…';
   try {
-    const data = new URLSearchParams(new FormData(enquiry));
-    data.append('page', location.origin + location.pathname);
-    const res = await fetch(FORM_ENDPOINT, { method: 'POST', body: data });
+    const res = await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        _subject: 'New website enquiry: ' + v('name') + (v('company') ? ' (' + v('company') + ')' : ''),
+        _template: 'table',
+        _honey: v('website'),
+        Name: v('name'),
+        Company: v('company') || '-',
+        email: v('email'),
+        'Project type': v('type'),
+        Brief: v('brief') || '-',
+        'Sent from': location.origin + location.pathname,
+      }),
+    });
     const out = await res.json();
-    if (!out.ok) throw new Error(out.error || 'Not saved');
+    if (String(out.success) !== 'true') throw new Error(out.message || 'Not sent');
     enquiry.reset();
     formMsg.textContent = 'Thank you. Your enquiry has been sent and we will be in touch shortly.';
   } catch (err) {
-    formMsg.textContent = 'Sorry, that did not send. Please email rajendra@aedbm.com or call +91 99025 53651.';
+    formMsg.textContent = /activat/i.test(err.message)
+      ? 'Almost there: this form is waiting for its one-time activation. Please try again in a few minutes.'
+      : 'Sorry, that did not send. Please email rajendra@aedbm.com or call +91 99025 53651.';
   } finally { btn.disabled = false; }
 });
